@@ -1,3 +1,5 @@
+"""Copy the guilty-dog picture to the entry output."""
+
 import os
 import shutil
 from pathlib import Path
